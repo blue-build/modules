@@ -39,7 +39,7 @@ model AkmodsModuleV1 {
   /** List of akmods to install.
    * See all available akmods here: https://github.com/ublue-os/akmods#kmod-packages
    */
-  install: Array<string>;
+  install?: Array<string>;
 
   /** Nvidia driver to install
    * - nvidia : for the old nvidia propietary driver, compatible with Maxwell and newer cards (but not Blackwell)
