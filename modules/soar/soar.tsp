@@ -1,11 +1,13 @@
 import "@typespec/json-schema";
 using TypeSpec.JsonSchema;
 
+@extension("additionalProperties", false)
 @jsonSchema("/modules/soar-latest.json")
 model SoarModuleLatest {
   ...SoarModuleV1;
 }
 
+@extension("additionalProperties", false)
 @jsonSchema("/modules/soar-v1.json")
 model SoarModuleV1 {
   /** The soar module installs & integrates soar package manager, as an alternative to Homebrew / Linuxbrew.
@@ -21,5 +23,4 @@ model SoarModuleV1 {
 
   /** This is a placeholder option which currently does nothing, as it was used before when there were multiple available repos. It may be repurposed to be used in the future. */
   `additional-repos`?: boolean = false;
-
 }

@@ -1,11 +1,13 @@
 import "@typespec/json-schema";
 using TypeSpec.JsonSchema;
 
+@extension("additionalProperties", false)
 @jsonSchema("/modules/justfiles-latest.json")
 model JustfilesModuleLatest {
   ...JustfilesModuleV1;
 }
 
+@extension("additionalProperties", false)
 @jsonSchema("/modules/justfiles-v1.json")
 model JustfilesModuleV1 {
   /** The justfiles module makes it easy to include just recipes from multiple files in Universal Blue -based images.

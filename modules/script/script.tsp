@@ -1,11 +1,13 @@
 import "@typespec/json-schema";
 using TypeSpec.JsonSchema;
 
+@extension("additionalProperties", false)
 @jsonSchema("/modules/script-latest.json")
 model ScriptModuleLatest {
   ...ScriptModuleV2;
 }
 
+@extension("additionalProperties", false)
 @jsonSchema("/modules/script-v2.json")
 model ScriptModuleV2 {
   /** The script module can be used to run arbitrary posix shell snippets and scripts at image build time.
@@ -20,6 +22,7 @@ model ScriptModuleV2 {
   scripts?: Array<string>;
 }
 
+@extension("additionalProperties", false)
 @jsonSchema("/modules/script-v1.json")
 model ScriptModuleV1 {
   /** The script module can be used to run arbitrary bash snippets and scripts at image build time.

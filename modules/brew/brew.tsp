@@ -1,11 +1,13 @@
 import "@typespec/json-schema";
 using TypeSpec.JsonSchema;
 
+@extension("additionalProperties", false)
 @jsonSchema("/modules/brew-latest.json")
 model BrewModuleLatest {
   ...BrewModuleV1;
 }
 
+@extension("additionalProperties", false)
 @jsonSchema("/modules/brew-v1.json")
 model BrewModuleV1 {
   /** The brew module installs Homebrew / Linuxbrew at build time and ensures the package manager remains up-to-date.

@@ -1,11 +1,13 @@
 import "@typespec/json-schema";
 using TypeSpec.JsonSchema;
 
+@extension("additionalProperties", false)
 @jsonSchema("/modules/gschema-overrides-latest.json")
 model GschemaOverridesModuleLatest {
   ...GschemaOverridesModuleV1;
 }
 
+@extension("additionalProperties", false)
 @jsonSchema("/modules/gschema-overrides-v1.json")
 model GschemaOverridesModuleV1 {
   /** The gschema-overrides module can be used for including system-setting overrides for GTK-based desktop environments.

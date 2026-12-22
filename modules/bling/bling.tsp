@@ -1,11 +1,13 @@
 import "@typespec/json-schema";
 using TypeSpec.JsonSchema;
 
+@extension("additionalProperties", false)
 @jsonSchema("/modules/bling-latest.json")
 model BlingModuleLatest {
   ...BlingModuleV1;
 }
 
+@extension("additionalProperties", false)
 @jsonSchema("/modules/bling-v1.json")
 model BlingModuleV1 {
   /** The bling module can be used to pull in small "bling" into your image.

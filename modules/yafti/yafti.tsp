@@ -1,11 +1,13 @@
 import "@typespec/json-schema";
 using TypeSpec.JsonSchema;
 
+@extension("additionalProperties", false)
 @jsonSchema("/modules/yafti-latest.json")
 model YaftiModuleLatest {
   ...YaftiModuleV1;
 }
 
+@extension("additionalProperties", false)
 @jsonSchema("/modules/yafti-v1.json")
 model YaftiModuleV1 {
   /** The yafti module can be used to install yafti and set it up to run on first boot.
