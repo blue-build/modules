@@ -4,7 +4,7 @@ using TypeSpec.JsonSchema;
 @extension("additionalProperties", false)
 @jsonSchema("/modules/script-latest.json")
 model ScriptModuleLatest {
-  ...ScriptModuleV1;
+  ...ScriptModuleV2;
 }
 
 @extension("additionalProperties", false)
